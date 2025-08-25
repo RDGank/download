@@ -1,0 +1,2 @@
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281740/suppl/GSE281740_sclc_cellranger.csv.gz
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207422/suppl/GSE207422_NSCLC_scRNAseq_UMI_matrix.txt.gz
