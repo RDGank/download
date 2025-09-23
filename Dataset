@@ -1,1 +1,21 @@
-
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE162nnn/GSE162025/suppl/GSE162025_RAW.tar
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
+wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/
