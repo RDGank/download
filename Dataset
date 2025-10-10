@@ -109,6 +109,12 @@ nohup wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232525/suppl/
 nohup wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173468/suppl/GSE173468_RAW.tar &
 nohup wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE136nnn/GSE136974/suppl/GSE136974_RAW.tar &
 
+nohup wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236581/suppl/GSE236581_counts.mtx.gz &
+nohup wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206785/suppl/GSE206785_scgex.txt.gz &
+nohup wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169246/suppl/GSE169246_TNBC_RNA.counts.mtx.gz &
+nohup wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE/suppl/ &
+
+
 wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE162nnn/GSE162025/suppl/GSE162025_RAW.tar
 wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE139nnn/GSE139324/suppl/GSE139324_RAW.tar
 wget -c https://ftp.ncbi.nlm.nih.gov/geo/series/GSE145nnn/GSE145281/suppl/GSE145281_All_blood_tumor_scale.txt.gz
